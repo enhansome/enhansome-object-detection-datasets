@@ -24,7 +24,7 @@
                 "open_issues": 1,
                 "owner": "M-3LAB",
                 "repo": "awesome-industrial-anomaly-detection",
-                "stars": 3873,
+                "stars": 3877,
                 "topics": [
                   "anomaly-detection",
                   "anomaly-segmentation",
@@ -51,10 +51,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-09-09T08:17:49Z",
-                "open_issues": 3,
+                "open_issues": 2,
                 "owner": "wenhwu",
                 "repo": "awesome-remote-sensing-change-detection",
-                "stars": 2383,
+                "stars": 2384,
                 "topics": [
                   "awesome",
                   "change-detection",
@@ -330,7 +330,7 @@
                 "id": 292016444,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T02:34:22Z",
+                "last_commit": "2026-11-30T10:52:35Z",
                 "open_issues": 69,
                 "owner": "open-edge-platform",
                 "repo": "datumaro",
@@ -375,11 +375,11 @@
                     "id": 192640529,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T02:44:09Z",
-                    "open_issues": 991,
+                    "last_commit": "2026-11-30T19:09:41Z",
+                    "open_issues": 992,
                     "owner": "HumanSignal",
                     "repo": "label-studio",
-                    "stars": 28783,
+                    "stars": 28794,
                     "topics": [
                       "annotation",
                       "annotation-tool",
@@ -448,11 +448,11 @@
                     "id": 139156354,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T13:58:40Z",
-                    "open_issues": 609,
+                    "last_commit": "2026-11-30T12:19:07Z",
+                    "open_issues": 603,
                     "owner": "cvat-ai",
                     "repo": "cvat",
-                    "stars": 17227,
+                    "stars": 17235,
                     "topics": [
                       "annotation",
                       "annotation-tool",
@@ -490,11 +490,11 @@
                     "id": 58374888,
                     "language": "Python",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-29T15:28:58Z",
-                    "open_issues": 89,
+                    "last_commit": "2026-11-30T11:51:00Z",
+                    "open_issues": 90,
                     "owner": "wkentaro",
                     "repo": "labelme",
-                    "stars": 16347,
+                    "stars": 16348,
                     "topics": [
                       "annotations",
                       "classification",
@@ -525,7 +525,7 @@
                     "open_issues": 246,
                     "owner": "microsoft",
                     "repo": "VoTT",
-                    "stars": 4426,
+                    "stars": 4427,
                     "topics": [
                       "annotation-tool",
                       "cntk",
@@ -623,7 +623,7 @@
                     "open_issues": 28,
                     "owner": "opendatalab",
                     "repo": "labelU",
-                    "stars": 1717,
+                    "stars": 1718,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:41:39.379Z"
@@ -1218,7 +1218,7 @@
                     "open_issues": 0,
                     "owner": "albumentations-team",
                     "repo": "albumentations",
-                    "stars": 15296,
+                    "stars": 15295,
                     "topics": [
                       "augmentation",
                       "deep-learning",
@@ -1375,7 +1375,7 @@
                 "open_issues": 93,
                 "owner": "detectRecog",
                 "repo": "CCPD",
-                "stars": 2673,
+                "stars": 2674,
                 "topics": [
                   "ccpd",
                   "dataset",
@@ -1477,7 +1477,7 @@
             "open_issues": 51,
             "owner": "VisDrone",
             "repo": "VisDrone-Dataset",
-            "stars": 2664,
+            "stars": 2666,
             "topics": []
           },
           "first_seen": "2026-08-28T18:41:39.379Z"
@@ -1592,7 +1592,7 @@
             "open_issues": 3,
             "owner": "Ben93kie",
             "repo": "SeaDronesSee",
-            "stars": 123,
+            "stars": 124,
             "topics": []
           },
           "first_seen": "2026-08-28T18:41:39.379Z"
@@ -1999,7 +1999,7 @@
             "open_issues": 47,
             "owner": "AIR-THU",
             "repo": "DAIR-V2X",
-            "stars": 657,
+            "stars": 656,
             "topics": []
           },
           "first_seen": "2026-08-28T18:41:39.379Z"
@@ -2193,7 +2193,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:31:16.151Z",
+    "last_updated": "2026-11-30T19:09:58.805Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of some awesome public object detection and recognition datasets.",
